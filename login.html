@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login ACLEDA University</title>
+    <link rel="stylesheet" href="css/hi.css">
+</head>
+<body class="signup-page">
+
+    <div class="signup-container">
+        <div class="signup-box">
+
+            <div class="signup-icon">
+                <img src="./AUB.png" alt="AUB Logo">
+            </div>
+
+            <h1>Welcome Back</h1>
+            <p class="subtitle">
+                Login to your ACLEDA University account
+            </p>
+
+            <form id="loginForm">
+
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        placeholder="Enter your email"
+                        required>
+                </div>
+
+                <div class="input-group">
+                    <label>Password</label>
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        placeholder="Enter your password"
+                        required>
+                </div>
+                <p style="text-align: right; margin: 10px 0;">
+                    <a href="#" id="forgotPasswordLink">
+                        Forgot Password?
+                    </a>
+                </p>
+
+                <button type="submit">
+                    Login →
+                </button>
+
+                <p id="loginMessage"></p>
+
+            </form>
+
+            <p class="login-text">
+                Don't have an account?
+                <a href="signup.html">Sign Up</a>
+            </p>
+
+            <a href="index.html" class="back-link">
+                ← Back to Home
+            </a>
+
+        </div>
+    
+    </div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

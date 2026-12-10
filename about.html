@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About ACLEDA University</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            background: #f5f8fc;
+            font-family: Arial, sans-serif;
+        }
+
+
+        /* BACKGROUND HERO*/
+        .about-hero {
+            min-height: 500px;
+            background:
+                linear-gradient(rgba(10, 35, 75, 0.65),
+                    rgba(10, 35, 75, 0.75)),
+                url("AC.jpg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .about-hero-content {
+
+            color: #fff;
+            animation: fadeup 1s ease;
+        }
+
+        .about-hero h1 {
+            color: #f5f8fc;
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .about-hero p {
+            color: #f5f8fc;
+            font-size: 20px;
+        }
+
+        .bnt {
+            display: inline-block;
+            background: #e3b83f;
+            color:#102f5c;
+            padding: 15px 25px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .bnt:hover {
+            background: #f5cf65;
+            transform: translateY(-4px);
+        
+        }
+
+        /* INFOMATION SECTION */
+        .about-infomation {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 35px;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.8);
+            line-height: 2;
+        }
+
+        .about-information h2 {
+            color:#102f5c
+        }
+
+        .about-information p {
+            color: #475569;
+            font-size: 18px;
+        }
+
+        @keyframes fadeup {
+            from {
+                opacity: 0;
+                transform: translateY(35px);             
+            }
+            to{
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .about-hero h1 {
+                font-size: 32px;
+            }
+
+            .about-information {
+                margin: 20px 15;
+                font-size: 23px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+
+    <!-- BACKGROUND SECTION -->
+    <section class="about-hero">
+    <div class="about-hero-content">
+    
+        <h1>
+            <i class="fa-solid fa-graduation-cap"></i>
+            ACLEDA University
+        </h1>
+    
+        <h2>About Our University</h2>
+    
+        <p>Welcome to ACLEDA University!</p>
+    
+        <p>Education is the key to a brighter future.</p>
+    
+        <a href="index.html" class="btn">
+            <i class="fa-solid fa-house"></i>
+            Back to Home
+        </a>
+    
+    </div>
+    
+    </section>
+    
+    
+    <!-- KHMER INFORMATION -->
+    <section class="about-information">
+    
+        <h2>អំពីសាកលវិទ្យាល័យ អេស៊ីលីដា</h2>
+    
+        <p>
+           . សាកលវិទ្យាល័យ អេស៊ីលីដា (ACLEDA University)
+            គឺជាគ្រឹះស្ថានអប់រំមួយនៅប្រទេសកម្ពុជា
+            ដែលមានទំនាក់ទំនងជាមួយវិស័យធនាគារ
+            ហិរញ្ញវត្ថុ និងការអភិវឌ្ឍធនធានមនុស្ស។
+        </p>
+    
+        <p>
+           . សាកលវិទ្យាល័យនេះមានគោលបំណងចូលរួមលើកកម្ពស់ចំណេះដឹង
+            ជំនាញវិជ្ជាជីវៈ និងសមត្ថភាពរបស់និស្សិត
+            ដើម្បីត្រៀមខ្លួនចូលទៅកាន់ទីផ្សារការងារ
+            និងអភិវឌ្ឍអាជីពនាពេលអនាគត។
+        </p>
+    
+    </section>
+</body>
+
+</html>
