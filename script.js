@@ -1,4 +1,4 @@
-import { supabase } from './utils/supabaseClient.js';
+import { supabase } from './supabaseClient.js';
 
 // Get Register Form
 const signupForm = document.getElementById('signupForm');
