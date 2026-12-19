@@ -9,7 +9,7 @@ export default defineConfig({
         about: resolve(__dirname, 'about.html'),
         login: resolve(__dirname, 'login.html'),
         signup: resolve(__dirname, 'signup.html'),
-        resetPassword: resolve(__dirname, 'reset-password.htm')
+        resetPassword: resolve(__dirname, 'reset-password.html')
       }
     }
   }
